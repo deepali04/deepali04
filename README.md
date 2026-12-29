@@ -1,12 +1,9 @@
 <div align="center">
 
 # Hi, I'm Deepali Nagwade 👋
-
 **Full-Stack Software Engineer · Distributed Systems · Event-Driven Cloud & Agentic AI**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-deepali04.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white)](https://deepali04.github.io/portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-deepalinagwade-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepalinagwade/)
-
+[Portfolio](https://deepali04.github.io/portfolio) | [LinkedIn](https://www.linkedin.com/in/deepalinagwade/)
 </div>
 
 ---
