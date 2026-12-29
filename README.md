@@ -6,7 +6,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-deepali04.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white)](https://deepali04.github.io/portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-deepalinagwade-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepalinagwade/)
-[![Email](https://img.shields.io/badge/Email-deepali.nagwade04%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deepali.nagwade04@gmail.com)
 
 </div>
 
