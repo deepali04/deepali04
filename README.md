@@ -36,10 +36,7 @@ I'm a Full-Stack Software Engineer with **6+ years of experience** building low-
 ### Featured Projects
 
 - **[GoalMate](https://github.com/deepali04/GoalMate)** — Real-time European football live score & match analytics platform powered by TypeScript, React, Redux, GraphQL, WebSockets, and Apache Kafka (`<100ms` UI updates across `20+` concurrent matches).
-- **[Streamlytics](https://github.com/deepali04/Streamlytics-A-fusion-of-streaming-and-analytics)** — Distributed microservices platform for personalized content streaming and engagement analytics built with Java, Spring Boot, Kafka, and GraphQL.
-- **[Portfolio](https://github.com/deepali04/portfolio)** ([Live Site](https://deepali04.github.io/portfolio)) — Editorial Light & Dark engineering portfolio built with zero-dependency semantic HTML, CSS, and Vanilla JS.
 - **[AI-Powered JourneyGenie](https://github.com/deepali04/AI-Powered-JourneyGenie)** — AI-assisted travel planning application generating personalized itineraries.
-- **[Efficient Search Engine](https://github.com/deepali04/Efficient-Search-Engine)** — Trie-backed search engine featuring real-time autocomplete and fast prefix lookup.
 
 ---
 
