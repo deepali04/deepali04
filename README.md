@@ -1,8 +1,6 @@
 <div align="center">
 
 # Hi, I'm Deepali Nagwade 👋
-**Full-Stack Software Engineer · Distributed Systems · Event-Driven Cloud & Agentic AI**
-
 [Portfolio](https://deepali04.github.io/portfolio) | [LinkedIn](https://www.linkedin.com/in/deepalinagwade/)
 </div>
 
@@ -11,11 +9,10 @@
 ### About Me
 
 I'm a Full-Stack Software Engineer with **6+ years of experience** building low-latency distributed systems, high-throughput e-commerce platforms, and event-driven cloud architectures.
-
-- 🔭 Currently at **PWI** architecting e-commerce catalog microservices, B2B AI quote agents, zero-downtime **Firestore → Supabase** pipelines, and parallel **Claude Code + MCP** agentic workflows across 12 production apps.
-- 🎓 **M.S. in Computer Science** from **Stevens Institute of Technology** (Hoboken, NJ) & **B.E. in Computer Science** from **SGSITS**.
-- ⚡ Previously engineered flash-sale order & search systems (**100K+ daily orders**) at **Infosys / Ajio** and distributed network orchestration platforms (**3,000+ devices**) at **Anuta Networks**.
-- 📍 Based in **Chicago / United States** · Open to relocation & full-stack / distributed systems roles.
+-  Currently at **PWI** architecting e-commerce catalog microservices, B2B AI quote agents, zero-downtime **Firestore → Supabase** pipelines, and parallel **Claude Code + MCP** agentic workflows across 12 production apps.
+-  **M.S. in Computer Science** from **Stevens Institute of Technology** (Hoboken, NJ) & **B.E. in Computer Science** from **SGSITS**.
+-  Previously engineered flash-sale order & search systems (**100K+ daily orders**) at **Infosys / Ajio** and distributed network orchestration platforms (**3,000+ devices**) at **Anuta Networks**.
+-  Based in **Chicago / United States** · Open to relocation & full-stack / distributed systems roles.
 
 ---
 
