@@ -9,7 +9,7 @@ Full-Stack Software Engineer (**6+ years**) specializing in low-latency distribu
 
 - **PWI (Current):** Architected React/TypeScript/Node.js/PostgreSQL/Kafka catalog microservices (**5,000+ listings**), `.NET` B2B AI quote agents, zero-downtime **Firestore → Supabase** pipelines, custom GCP Algolia indexers, and parallel **Claude Code + MCP** workflows across 12 apps (**75+ hrs/mo** saved).
 - **Infosys / Ajio:** Built Java Spring Boot, gRPC, Apache Solr, and Kafka order/search services handling **100K+ daily orders** (`<2s` flash-sale updates, `99.9%` reliability).
-- **Anuta Networks:** Engineered Node.js/Java dashboards for **3,000+ enterprise devices**, RabbitMQ async workers, and AWS/CI-CD automation.
+- **Anuta Networks:** Engineered Node.js/Java dashboards for **3,000+ devices**, RabbitMQ async workers, and AWS/CI-CD automation.
 
 ### Tech Stack
 
